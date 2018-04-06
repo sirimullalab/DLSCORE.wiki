@@ -12,7 +12,7 @@
 
     pip install --ignore-installed --upgrade <package url>
     
-   Package urls are available <a target='_blank' href='https://www.tensorflow.org/install/install_linux#the_url_of_the_tensorflow_python_package'>here</a>. Url for the cpu version (python 3.5) is `https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-1.6.0-cp34-cp34m-linux_x86_64.whl` </li>
+   Package urls are available <a target='_blank' href='https://www.tensorflow.org/install/install_linux#the_url_of_the_tensorflow_python_package'>here</a>. Url for the cpu version (python 3.5) is `https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-1.6.0-cp35-cp35m-linux_x86_64.whl` </li>
   <li> Install Keras 
 
     pip install keras
