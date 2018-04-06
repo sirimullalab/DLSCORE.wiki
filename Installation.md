@@ -1,7 +1,7 @@
 <ul>
  <li><b> Linux </b></li>
  <ol>
-  <li> Install Anaconda 3 (Download from <a target='_blank' href='https://www.anaconda.com/download/#linux'>here</a>) </li>
+  <li> Install Anaconda 3 (Download from <a href="https://www.anaconda.com/download/#linux" target="_blank">here</a>) </li>
   <li> Create a new environment and activate it
     
     conda create -n <env_name> python=3.5 anaconda
