@@ -1,5 +1,5 @@
 <ul>
- <li><b> Linux </b></li>
+ <li><b> Installing inside a python environment</b></li>
  <ol>
   <li> Install Anaconda 3 (Download from <a href="https://www.anaconda.com/download/#linux" target="_blank">here</a>) </li>
   <li> Create a new environment and activate it
