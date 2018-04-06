@@ -20,7 +20,7 @@
   </li>
  
  <li> Install MglTools (<a target='_blank' href='http://mgltools.scripps.edu/downloads'>Source</a>). Make sure
-    `pythonsh` command works in the terminal</li>
+    ` pythonsh ` command works in the terminal</li>
  <li> Clone the code from Github
 
    ```git clone -b branch-hassan https://github.com/sirimullalab/dlscore.git```
