@@ -1,1 +1,1 @@
-Welcome to the DLSCORE wiki!
+DLSCORE is an open source scoring function for predicting protein-ligand binding affinity.
